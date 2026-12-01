@@ -1,9 +1,7 @@
+<<<<<<< HEAD
 
 hi guyzz
 
 hellooooii
 
-wdcwdc
-wdc
-dwc
-dc
+this is my sample
